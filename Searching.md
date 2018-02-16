@@ -1,0 +1,3 @@
+- [x] linear-search
+- [ ] binary-search
+- [ ] fibonacci-search
