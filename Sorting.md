@@ -1,8 +1,8 @@
-- [ ]Selection Sort
-- [ ]Bubble Sort
-- [ ]Insertion Sort
-- [ ]Merge Sort
-- [ ]Quick Sort
-- [ ]Heap Sort
-- [ ]Radix Sort
-- [ ]Bucket Sort
+- [ ] Selection Sort
+- [ ] Bubble Sort
+- [ ] Insertion Sort
+- [ ] Merge Sort
+- [ ] Quick Sort
+- [ ] Heap Sort
+- [ ] Radix Sort
+- [ ] Bucket Sort
